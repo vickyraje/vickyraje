@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=210&section=header&text=Vignesh%20Viswanathan&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Technical%20Lead%20%7C%20Senior%20Full-Stack%20Engineer%20(10%2B%20Years)&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Vignesh Viswanathan Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=210§ion=header&text=Vignesh%20Viswanathan&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Technical%20Lead%20%7C%20Senior%20Full-Stack%20Engineer%20(10%2B%20Years)&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Vignesh Viswanathan Header" />
 </div>
 
 <p align="center">
   <a href="https://github.com/vickyraje">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=680&lines=10%2B+Years+in+Software+Engineering+%26+Backend+Architecture;Building+High-Throughput+ERPs%2C+FinTech+%26+SaaS+Platforms;Laravel+%7C+Node.js+%7C+Next.js+%7C+React+%7C+Angular+%7C+MongoDB+%7C+PostgreSQL" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=0EA5E9¢er=true&vCenter=true&width=680&lines=10%2B+Years+in+Software+Engineering+%26+Backend+Architecture;Building+High-Throughput+ERPs%2C+FinTech+%26+SaaS+Platforms;Laravel+%7C+Node.js+%7C+Next.js+%7C+React+%7C+Angular+%7C+MongoDB+%7C+PostgreSQL" alt="Typing SVG" />
   </a>
 </p>
 
@@ -89,7 +89,15 @@ Results-driven **Technical Lead & Senior Full-Stack Engineer** with **10+ years 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <p align="center">
+        <!-- Replace src with ./assets/flowretail-banner.png once uploaded -->
+        <img src="https://placehold.co/600x220/0F172A/0EA5E9?text=FlowRetail+Enterprise+ERP&font=montserrat" width="100%" alt="FlowRetail Preview" />
+      </p>
       <h3>🏢 FlowRetail — Multi-Store Enterprise ERP</h3>
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-PRODUCTION-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/REPO-PRIVATE_ENTERPRISE-334155?style=flat-square&logo=lock&logoColor=white" />
+      </p>
       <p>Enterprise retail, jewelry, and optical inventory ERP built for multi-branch operations. Engineered database-side MongoDB aggregation pipelines, compound indexing, and chunked bulk writes to process multi-million-record datasets with OpenSSL-encrypted on-premise Docker deployments.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
@@ -97,28 +105,41 @@ Results-driven **Technical Lead & Senior Full-Stack Engineer** with **10+ years 
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       </p>
-      <p>
-        <a href="https://github.com/vickyraje"><b>🔗 View Architecture</b></a>
-      </p>
     </td>
     <td width="50%" valign="top">
+      <p align="center">
+        <!-- Replace src with ./assets/fintech-banner.png once uploaded -->
+        <img src="https://placehold.co/600x220/0F172A/38BDF8?text=FinTech+%26+Gold-Loan+Core&font=montserrat" width="100%" alt="FinTech Gold Loan Preview" />
+      </p>
       <h3>💳 FinTech & Gold-Loan Payment Core</h3>
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-LIVE_PRODUCTION-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/SECURITY-mTLS_BANKING-721412?style=flat-square&logo=openssl&logoColor=white" />
+      </p>
       <p>High-security backend transaction and disbursement engine powering digital gold-loan workflows. Integrated Axis Bank Saksham mTLS payment transfers, ICICI composite banking APIs, and real-time mobile API gateways with strict audit logging.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-        <img src="https://img.shields.io/badge/mTLS_Security-721412?style=flat-square&logo=openssl&logoColor=white" />
+        <img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat-square&logo=fastapi&logoColor=white" />
       </p>
       <p>
-        <a href="https://muthalagugold.com"><b>🌐 Live Platform</b></a> &nbsp;|&nbsp;
-        <a href="https://bmggoldmarket.com"><b>🌐 Gold Market</b></a>
+        <a href="https://muthalagugold.com"><img src="https://img.shields.io/badge/Live-muthalagugold.com-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+        <a href="https://bmggoldmarket.com"><img src="https://img.shields.io/badge/Live-bmggoldmarket.com-0284C7?style=flat-square&logo=googlechrome&logoColor=white" /></a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <p align="center">
+        <!-- Replace src with ./assets/caasr-banner.png once uploaded -->
+        <img src="https://placehold.co/600x220/0F172A/0EA5E9?text=CAASR+Academic+Platform&font=montserrat" width="100%" alt="CAASR Preview" />
+      </p>
       <h3>🎓 CAASR — Academic Conference & Digital Library</h3>
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-DEPLOYED-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/REPO-PRIVATE_CLIENT-334155?style=flat-square&logo=lock&logoColor=white" />
+      </p>
       <p>Full-stack conference management, journal publishing, and digital library platform featuring automated topic-based reviewer routing, multi-stage notification workflows, and cached public facet filtering.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
@@ -126,13 +147,18 @@ Results-driven **Technical Lead & Senior Full-Stack Engineer** with **10+ years 
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
         <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
       </p>
-      <p>
-        <a href="https://github.com/vickyraje"><b>🔗 View Repository</b></a>
-      </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧾 Multi-Tenant GST Invoicing SaaS (PWA)</h3>
-      <p>Cloud-native GST and non-GST billing platform supporting offline-capable PWA workflows, strict multi-tenant data isolation, automated tax breakdowns, and role-based access control for SMEs.</p>
+      <p align="center">
+        <!-- Replace src with ./assets/invoicing-banner.png once uploaded -->
+        <img src="https://placehold.co/600x220/0F172A/38BDF8?text=Multi-Tenant+GST+SaaS+%26+Commerce&font=montserrat" width="100%" alt="Invoicing SaaS Preview" />
+      </p>
+      <h3>🧾 Multi-Tenant GST Invoicing SaaS & Commerce</h3>
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-ACTIVE_DEVELOPMENT-F59E0B?style=flat-square" />
+        <img src="https://img.shields.io/badge/ARCHITECTURE-MULTI--TENANT_PWA-0EA5E9?style=flat-square" />
+      </p>
+      <p>Cloud-native GST and non-GST billing platform supporting offline-capable PWA workflows, strict multi-tenant data isolation, automated tax breakdowns, and regional e-commerce storefront integrations.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js_PWA-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
@@ -140,8 +166,7 @@ Results-driven **Technical Lead & Senior Full-Stack Engineer** with **10+ years 
         <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
       </p>
       <p>
-        <a href="https://velvannam.in"><b>🌐 E-Commerce Storefront</b></a> &nbsp;|&nbsp;
-        <a href="https://github.com/vickyraje"><b>🔗 GitHub</b></a>
+        <a href="https://velvannam.in"><img src="https://img.shields.io/badge/Live-velvannam.in-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" /></a>
       </p>
     </td>
   </tr>
@@ -177,5 +202,5 @@ Results-driven **Technical Lead & Senior Full-Stack Engineer** with **10+ years 
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=100&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=100§ion=footer" width="100%" alt="Footer" />
 </div>
