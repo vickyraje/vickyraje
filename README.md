@@ -3,8 +3,8 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/vickyraje">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=0EA5E9¢er=true&vCenter=true&width=850&height=45&lines=10%2B+Years+in+Software+Engineering+%26+Backend+Architecture;Building+High-Throughput+ERPs%2C+FinTech+%26+SaaS+Platforms;Laravel+%7C+Node.js+%7C+Next.js+%7C+React+%7C+Angular+%7C+MongoDB+%7C+PostgreSQL" width="100%" alt="Typing SVG" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&height=50&lines=Senior+PHP+%26+Laravel+Developer;Full+Stack+Developer;ReactJS+%7C+Next.js+%7C+MySQL;11%2B+Years+of+Experience" alt="Typing SVG" />
   </a>
 </p>
 
