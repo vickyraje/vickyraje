@@ -84,14 +84,68 @@ Results-driven **Technical Lead & Senior Full-Stack Engineer** with **10+ years 
 
 ---
 
-### 📌 Key Engineering Highlights
+### 🚀 Featured Projects
 
-| Domain | Architecture & Impact |
-| :--- | :--- |
-| **Enterprise Retail & Jewelry ERP** | Engineered multi-store inventory, billing, and analytics workflows (**Laravel, Angular, MongoDB**) handling multi-million-record datasets via compound indexing and aggregation pipelines. |
-| **FinTech & Gold-Loan Systems** | Built secure backend transaction services integrating **mTLS banking APIs**, automated disbursements, and mobile API gateways. |
-| **Multi-Tenant Invoicing SaaS** | Architected GST/non-GST billing workflows, role-based tenant isolation, and PWA interfaces using **Next.js, Laravel, MongoDB, and Tailwind CSS**. |
-| **Academic & Digital Library Platform** | Built full-stack conference management, automated reviewer routing, and publication workflows with **Next.js, TypeScript, PostgreSQL, and Drizzle ORM**. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 FlowRetail — Multi-Store Enterprise ERP</h3>
+      <p>Enterprise retail, jewelry, and optical inventory ERP built for multi-branch operations. Engineered database-side MongoDB aggregation pipelines, compound indexing, and chunked bulk writes to process multi-million-record datasets with OpenSSL-encrypted on-premise Docker deployments.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/vickyraje"><b>🔗 View Architecture</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💳 FinTech & Gold-Loan Payment Core</h3>
+      <p>High-security backend transaction and disbursement engine powering digital gold-loan workflows. Integrated Axis Bank Saksham mTLS payment transfers, ICICI composite banking APIs, and real-time mobile API gateways with strict audit logging.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/mTLS_Security-721412?style=flat-square&logo=openssl&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://muthalagugold.com"><b>🌐 Live Platform</b></a> &nbsp;|&nbsp;
+        <a href="https://bmggoldmarket.com"><b>🌐 Gold Market</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 CAASR — Academic Conference & Digital Library</h3>
+      <p>Full-stack conference management, journal publishing, and digital library platform featuring automated topic-based reviewer routing, multi-stage notification workflows, and cached public facet filtering.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+      </p>
+      <p>
+        <a href="https://github.com/vickyraje"><b>🔗 View Repository</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 Multi-Tenant GST Invoicing SaaS (PWA)</h3>
+      <p>Cloud-native GST and non-GST billing platform supporting offline-capable PWA workflows, strict multi-tenant data isolation, automated tax breakdowns, and role-based access control for SMEs.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js_PWA-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://velvannam.in"><b>🌐 E-Commerce Storefront</b></a> &nbsp;|&nbsp;
+        <a href="https://github.com/vickyraje"><b>🔗 GitHub</b></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
