@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=210§ion=header&text=Vignesh%20Viswanathan&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Technical%20Lead%20%7C%20Senior%20Full-Stack%20Engineer%20(10%2B%20Years)&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Vignesh Viswanathan Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=210&section=header&text=Vignesh%20Viswanathan&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Technical%20Lead%20%7C%20Senior%20Full-Stack%20Engineer%20(10%2B%20Years)&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Vignesh Viswanathan Header" />
 </div>
 
 <p align="center">
   <a href="https://github.com/vickyraje">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=0EA5E9¢er=true&vCenter=true&width=680&lines=10%2B+Years+in+Software+Engineering+%26+Backend+Architecture;Building+High-Throughput+ERPs%2C+FinTech+%26+SaaS+Platforms;Laravel+%7C+Node.js+%7C+Next.js+%7C+React+%7C+Angular+%7C+MongoDB+%7C+PostgreSQL" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=680&lines=10%2B+Years+in+Software+Engineering+%26+Backend+Architecture;Building+High-Throughput+ERPs%2C+FinTech+%26+SaaS+Platforms;Laravel+%7C+Node.js+%7C+Next.js+%7C+React+%7C+Angular+%7C+MongoDB+%7C+PostgreSQL" alt="Typing SVG" />
   </a>
 </p>
 
@@ -15,8 +15,6 @@
   </a>
   <img src="https://img.shields.io/badge/EXPERIENCE-10%2B%20YEARS-0EA5E9?style=for-the-badge" alt="10+ Years Experience" />
 </p>
-
----
 
 ### 👨‍💻 About Me
 
@@ -202,5 +200,5 @@ Results-driven **Technical Lead & Senior Full-Stack Engineer** with **10+ years 
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=100§ion=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=100&section=footer" width="100%" alt="Footer" />
 </div>
