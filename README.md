@@ -191,10 +191,10 @@ Results-driven **Technical Lead & Senior Full-Stack Engineer** with **10+ years 
   <a href="https://github.com/vickyraje">
     <img src="https://img.shields.io/badge/GitHub-vickyraje-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com">
+  <a href="https://www.linkedin.com/in/vickyraje/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
-  <a href="mailto:vignesh@example.com">
+  <a href="mailto:v.vickysp@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
