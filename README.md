@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/vickyraje">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=680&lines=10%2B+Years+in+Software+Engineering+%26+Backend+Architecture;Building+High-Throughput+ERPs%2C+FinTech+%26+SaaS+Platforms;Laravel+%7C+Node.js+%7C+Next.js+%7C+React+%7C+Angular+%7C+MongoDB+%7C+PostgreSQL" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=0EA5E9¢er=true&vCenter=true&width=820&height=45&lines=10%2B+Years+in+Software+Engineering+%26+Backend+Architecture;Building+High-Throughput+ERPs%2C+FinTech+%26+SaaS+Platforms;Laravel+%7C+Node.js+%7C+Next.js+%7C+React+%7C+Angular+%7C+MongoDB+%7C+PostgreSQL" alt="Typing SVG" />
   </a>
 </p>
 
