@@ -1,50 +1,127 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=210&section=header&text=Vignesh%20Viswanathan&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Technical%20Lead%20%7C%20Senior%20Full-Stack%20Engineer%20(10%2B%20Years)&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Vignesh Viswanathan Header" />
+</div>
+
 <p align="center">
-  <img src="./banner.jpg" alt="Profile Banner" width="100%">
+  <a href="https://github.com/vickyraje">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=680&lines=10%2B+Years+in+Software+Engineering+%26+Backend+Architecture;Building+High-Throughput+ERPs%2C+FinTech+%26+SaaS+Platforms;Laravel+%7C+Node.js+%7C+Next.js+%7C+React+%7C+Angular+%7C+MongoDB+%7C+PostgreSQL" alt="Typing SVG" />
+  </a>
 </p>
 
-# Hi there, I'm a Technical Lead & Systems Architect 👋
-
-I am a **Technical Lead & Senior Full-Stack Architect** with **11+ years of experience** specializing in **enterprise-grade Laravel ecosystems**, distributed backend architectures, and high-performance full-stack web applications. 
-
-My focus centers on designing resilient server-side infrastructure, optimizing high-throughput database layers, and translating complex domain requirements into maintainable, scalable software. As an engineering leader, I balance hands-on architecture with mentoring teams, establishing CI/CD and clean code standards, and driving end-to-end product execution.
-
----
-
-### 🏛️ Architectural Focus & Core Strengths
-
-- **Enterprise Laravel Architecture:** Domain-Driven Design (DDD), Modular Monoliths, Microservices, Event-Driven Systems, Queues & Workers (RabbitMQ / Redis), and high-load caching strategies.
-- **API Engineering & Integration:** High-throughput RESTful & Composite APIs, Webhooks, GraphQL, third-party ERP/payment gateways, and strict schema contracts.
-- **Database Engineering & Performance:** Deep query optimization, indexing strategies, schema partitioning, and hybrid data modeling across relational (**MySQL, PostgreSQL**) and document stores (**MongoDB**).
-- **Engineering Leadership:** System design reviews, technical roadmapping, mentoring mid/senior engineers, sprint governance, and enforcing automated testing (TDD, PHPUnit/Pest).
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vickyraje&label=PROFILE%20VIEWS&color=0EA5E9&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/vickyraje?tab=followers">
+    <img src="https://img.shields.io/github/followers/vickyraje?label=FOLLOWERS&style=for-the-badge&color=1E293B&logo=github" alt="GitHub Followers" />
+  </a>
+  <img src="https://img.shields.io/badge/EXPERIENCE-10%2B%20YEARS-0EA5E9?style=for-the-badge" alt="10+ Years Experience" />
+</p>
 
 ---
 
-### 🛠️ Tech Stack & Systems Expertise
+### 👨‍💻 About Me
 
-| Domain | Technologies & Tools |
+Results-driven **Technical Lead & Senior Full-Stack Engineer** with **10+ years of experience** architecting scalable web platforms, multi-store enterprise ERPs, FinTech payment pipelines, and high-concurrency APIs.
+
+- 🏗️ **Architecture & Scale:** Specialized in database-side aggregation pipelines, multi-million-record retail datasets, microservices, and multi-tenant SaaS systems.
+- 🔐 **Security & FinTech:** Hands-on experience integrating banking APIs (mTLS payment transfers, composite banking gateways), encrypted on-premise Docker deployments, and IP protection.
+- 🚀 **Leadership:** Led cross-functional engineering teams from system design and schema modeling through cloud CI/CD delivery on AWS, Netlify, and Render.
+- 📍 **Location:** Tamil Nadu, India
+
+---
+
+### 🛠️ Tech Stack & Core Expertise
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚙️ Backend & APIs</h4>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white" />
+        <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
+        <img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat-square&logo=fastapi&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎨 Frontend & Mobile</h4>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🗄️ Databases & ORMs</h4>
+      <p>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>☁️ Cloud, DevOps & Security</h4>
+      <p>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS_EC2_%26_S3-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+        <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
+        <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
+        <img src="https://img.shields.io/badge/OpenSSL_%26_mTLS-721412?style=flat-square&logo=openssl&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📌 Key Engineering Highlights
+
+| Domain | Architecture & Impact |
 | :--- | :--- |
-| **Backend & Frameworks** | **PHP 8.x**, **Laravel (Advanced / Internals)**, Node.js, Python, Composer |
-| **Frontend Ecosystem** | Next.js, React.js, TypeScript, Vue.js, Tailwind CSS, Blade |
-| **Databases & Data Stores** | MongoDB, MySQL, PostgreSQL, Redis, Database Query Profiling |
-| **DevOps, Cloud & Tooling** | Docker, AWS (S3, EC2, RDS), CI/CD Actions, Linux, Git / GitHub |
-| **Architecture & Patterns** | Domain-Driven Design (DDD), SOLID, Event Sourcing, Microservices, REST / Composite APIs |
-| **Leadership & Governance** | Technical Mentorship, Agile/Scrum, Architecture RFCs, Code Quality Gates |
+| **Enterprise Retail & Jewelry ERP** | Engineered multi-store inventory, billing, and analytics workflows (**Laravel, Angular, MongoDB**) handling multi-million-record datasets via compound indexing and aggregation pipelines. |
+| **FinTech & Gold-Loan Systems** | Built secure backend transaction services integrating **mTLS banking APIs**, automated disbursements, and mobile API gateways. |
+| **Multi-Tenant Invoicing SaaS** | Architected GST/non-GST billing workflows, role-based tenant isolation, and PWA interfaces using **Next.js, Laravel, MongoDB, and Tailwind CSS**. |
+| **Academic & Digital Library Platform** | Built full-stack conference management, automated reviewer routing, and publication workflows with **Next.js, TypeScript, PostgreSQL, and Drizzle ORM**. |
 
 ---
 
-### ⚡ Highlights of What I Do
-
-- 🚀 **Architecting from Scratch:** Designing modular, testable backends capable of serving high concurrent traffic with minimal latency.
-- 🔧 **Refactoring & Optimization:** Transforming legacy codebases into modern service-oriented layers; profiling bottlenecks in N+1 queries, memory usage, and background jobs.
-- 🤝 **Scaling Teams:** Bridging technical design with business value, aligning frontend/backend streams, and fostering culture around clean code and documentation.
-
----
+### 📊 GitHub Analytics
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vickyraje/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vickyraje&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=0EA5E9&icon_color=0EA5E9&text_color=E2E8F0" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=vickyraje&theme=tokyonight&hide_border=true&background=0F172A&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vickyraje&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=0EA5E9&text_color=E2E8F0&langs_count=8" alt="Top Languages" />
+</p>
+
+---
+
+### 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/vickyraje">
+    <img src="https://img.shields.io/badge/GitHub-vickyraje-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="mailto:v.vickysp@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=flat-square&logo=gmail" alt="Email" />
+  <a href="https://www.linkedin.com">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vignesh@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=100&section=footer" width="100%" alt="Footer" />
+</div>
